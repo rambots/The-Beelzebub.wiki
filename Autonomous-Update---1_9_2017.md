@@ -4,5 +4,5 @@
 4. Tracking all tasks in the "Issues" tab (  Go over the issues for the 1.0.0 release )
 5. Monitoring progress in the "Projects" tabs.( Show example and how students need to move issues )
 6. Assignment of tasks for the wednesday release
-7. Everyone checks out the 'control-board-drive-subsystem branch'
+7. Everyone checks out the 'v1.0.0'
 8. Students can build the jar by themselves every day and deploy it to the robot but every saturday is the big release, if not before.
