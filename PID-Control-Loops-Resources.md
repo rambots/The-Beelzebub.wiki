@@ -1,0 +1,49 @@
+* http://wpilib.screenstepslive.com/s/3120/m/7912/l/79828-operating-the-robot-with-feedback-from-sensors-pid-control
+
+* http://nacsvn.aasd.k12.wi.us/repos/nac-software-publish/Utilities/Team93PIDController.java
+
+* http://www.stormgears.org/uploads/2/9/8/9/2989377/control_systems_white_paper_5422.pdf
+
+* https://wpilib.screenstepslive.com/s/3120/m/7882/l/79335-writing-the-code-for-a-pidsubystem-in-java
+
+* https://wpilib.screenstepslive.com/s/3120/m/7882/l/79336-operating-a-pidsubsystem-from-a-command-in-java
+
+* https://www.chiefdelphi.com/forums/showthread.php?t=101244 ( look at ether's post )
+
+* https://github.com/FRC-236/ExampleCode/wiki/Learning-Java-for-FRC
+
+* http://first.wpi.edu/FRC/roborio/stable/docs/java/edu/wpi/first/wpilibj/PIDController.html
+
+* http://frc-west.github.io/courses/CSE1240/5-Input,OutputAndProgrammingMethodology/2-PIDControl/
+
+* http://wpilib.screenstepslive.com/s/4485/m/13809/l/599736-pidsubsystems-for-built-in-pid-control
+
+* Someone's reply on Reddit 
+
+Ah, alright. Yeah, their docs are not the most helpful. There's some Java/software-heavy parts, some more theory-focused parts, and some stuff kind of specific to the problem you're having below. And I'm a little rusty on WPILib. I'm happy to answer more questions and/or clarify what's here already.
+API stuff
+The basics are that you need a PIDController object that does the magic, and it takes the P, I, and D constants and the input and output. The input is an object whose class implements the PIDSource interface, and the output similarly implements the PIDOutput interface.
+The PIDSource interface means that the class has a pidGet() function. It's already implemented in the following wpilibj classes: Encoder, Counter, AnalogInput, Ultrasonic, Gyro, AnalogPotentiometer, and AnalogAccelerometer, meaning these will work out of the box when you pass one as the PIDSource in the constructor.
+Roughly the same applies to PIDOutput and its pidWrite() function. Out of the box you can use any of CANJaguar, CANTalon, Victor, Jaguar, TalonSRX, Talon, and VictorSP as a PIDOutput.
+You can also write your own classes that can act as a PIDSource or PIDOutput if you need to do funky stuff, or want to combine multiple inputs or outputs or something.
+Setup
+Anyhow, basic setup is actually pretty straightforward:
+Encoder liftEncoder = ...;
+Victor liftMotor = ...;
+PIDController pid = new PIDController(kp, ki, kd, liftEncoder, liftMotor);
+pid.enable();  //enable the PID controller
+When enabled, the PIDController pid automatically and regularly samples liftEncoder and sets/updates liftMotor. The rate is configurable, but the default of 50ms should be fine for a physical system like this.
+On its own, this will probably go haywire. Your feedback is rotary encoder ticks (like you would see with liftEncoder.get()) and you want a motor speed (like you'd use with liftMotor.set()) out. pid.setInputRange(double min, double max)and pid.setOutputRange(double min, double max) will help with that. This also lets you cap the speed the motor can move, in a case like if full speed is way too fast.
+You can also enable() and disable() the PID controller at any time to give the motor a break. The encoder should keep track of counts all the time, so starting and stopping the PID shouldn't affect it, but it may behave erratically if it's enable()'d to a far away setpoint. More on setpoints below.
+Use
+So, with pid set up, the ranges configured, and the control loop running, it shouldn't do more than just sit there. The motor might hum or buzz a little, but that means it's working. To move your lift, you'll need to set a setpoint. The call for this is pid.setSetpoint(value). You'll want value going in to be the number of encoder ticks that correspond to the position you want.
+You can use pid.onTarget() to check if the error is 0, or "close enough" to it as specified by pid.setTolerance(), pid.setAbsoluteTolerance(), or pid.setPercentTolerance().
+To have this perform reliably, you'll have to zero out the encoder at a known position (when the robot starts and/or on demand), and know roughly the number of ticks to get to the position you want. You can make it easier with an intermediate function to convert your lift's position to encoder ticks.
+Tuning
+For tuning PIDs, it's best to start with adjusting P (proportional), leaving the I and D (integral and derivative) 0 at first, then moving on to I, and then D. The goal is to ultimately make the output approach the setpoint as fast as you can without going past it, but in practice it's hard to get perfect, especially by hand-tuning. And sometimes a little overshoot is allowed for faster movement, and sometimes systems go a little slower to get very precise positioning.
+As far as setting P, I, and D, you can do it statically in the code, in a settings file, or have inputs on the robot or driver's station so you can tune it on the fly. The third approach is especially useful for the initial tuning. Just make sure to disable the PID before updating the values.
+Wikipedia is a reasonably good resource for the theory, ignoring the math, and here's a decent illustration of manual tuning.
+
+https://en.wikipedia.org/wiki/PID_controller#PID_controller_theory
+https://en.wikipedia.org/wiki/File:PID_Compensation_Animated.gif
+
