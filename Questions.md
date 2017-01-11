@@ -1,7 +1,8 @@
 1. Where are the 2 joysticks in the code?
 2. Making it better 
  - Using PID to keep driving straight
- - Using the Gyro NavX
+ - Using the Gyro 
+ - Using NavX
 3. Do we have 2 speed controllers or 4 speed controllers?
 4. How are we turning left or right using the tank drive? 
 5. Can we turn in position?
@@ -14,7 +15,7 @@
 12. Clean up the develop branch
 13. Add PID functionality to Crate Robot
 14. Should you have 1 PID controller for the entire drive subsystem or 1 PID controller per speed controller?
-15. Do we have NavX(gyro)?
+~~15. Do we have NavX/gyro?~~
 16. Come up with plan to introduce other subsystems to the team( shooter, gear dropper, intake, drive )
 17. Figure out how are we layering in the code for each subsystem?
  - Basic commands + subsystem
