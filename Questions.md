@@ -1,4 +1,4 @@
-~~1. Where are the 2 joysticks in the code?~~ 
+~~1. Where are the 2 joysticks in the code?~~
 2. Making it better 
  - Using PID to keep driving straight
  - Using the Gyro 
