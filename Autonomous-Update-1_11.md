@@ -30,8 +30,10 @@
 
 1. PID overview for Mahim, Arlenis
    * P, I, D, F
-   * Using wheel encoders for the drive subsystem is the first task
-   * Not using PIDSubsystem. We will use our own PIDController objects
+   * Difference between the theoretical PID and the programmatic PID
+   * Using wheel encoders for the drive subsystem is the first task ( to determine 'distance' traversed )
+   * Using NavX is the next task ( to determine 'heading' )
+   * Not using "extends PIDSubsystem" and neither do I want to "implements PIDOutput" We will use our own PIDController objects
    * Still deciding strategy of placement of PIDController thread.
 2. Using NavX ( Collision detection, AutoBalance and RotateToAngle ) [ http://www.kauailabs.com/public_files/navx-mxp/apidocs/java/com/kauailabs/navx/frc/AHRS.html ] ( Example code : https://github.com/frc4571/ExternalLibrarySampleCode )
 
