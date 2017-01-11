@@ -4,8 +4,11 @@
  - Using PID to keep driving straight
  - Using the Gyro 
  - Using NavX
+
 ~~3. Do we have 2 speed controllers or 4 speed controllers?~~
+
 ~~4. How are we turning left or right using the tank drive? ~~
+
 5. Can we turn in position?
 6. Using PIDController v/s writing your own?
 7. Where do we do measurements for PID based on wheel diameter, circumference etc? like in https://github.com/Kauaibots/FRC/blob/master/Software/2016/DriveMule2016/src/org/usfirst/frc2465/Robot/subsystems/Drive.java
