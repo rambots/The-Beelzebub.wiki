@@ -9,7 +9,7 @@
 6. Using PIDController v/s writing your own?
 7. Where do we do measurements for PID based on wheel diameter, circumference etc? like in https://github.com/Kauaibots/FRC/blob/master/Software/2016/DriveMule2016/src/org/usfirst/frc2465/Robot/subsystems/Drive.java
 8. Figure out how to make the Drive Train rock solid
-9. Where is logging happening?
+9. Where is logging happening? Display logs on the smart dashboard
 10. Add everything to be pushed to the smart dashboard
 11. Ask Mahim to send a pull request to be code reviewed and explain to him the process.
 12. Clean up the develop branch
