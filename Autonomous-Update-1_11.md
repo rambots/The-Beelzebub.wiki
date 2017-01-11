@@ -4,6 +4,7 @@
 2. Assignment of tasks 
 3. We have some wiggle room until the other teams catchup, so lets perfect the drive subsystem.
 4. Once the drive system current version is fixed per steps below, send pull request to merge into "Develop" [Mahim]
+5. Autonomous mode strategy 
 
 ## Drive subsystem
 
@@ -27,4 +28,13 @@
 1. PID overview for Mahim, Arlenis
    * P, I, D, F
    * Using wheel encoders for the drive subsystem is the first task
-2. Using NavX ( Collision detection, AutoBalance and RotateToAngle ) [ http://www.kauailabs.com/public_files/navx-mxp/apidocs/java/com/kauailabs/navx/frc/AHRS.html ]
+2. Using NavX ( Collision detection, AutoBalance and RotateToAngle ) [ http://www.kauailabs.com/public_files/navx-mxp/apidocs/java/com/kauailabs/navx/frc/AHRS.html ] ( Example code : https://github.com/frc4571/ExternalLibrarySampleCode )
+
+## Subsystem ownership
+
+1. Drive : R2D2
+2. Intake : Leslie
+3. Mill : Sharom
+4. Shooter : Mahim
+5. Peg : Arlenis
+6. Hood : Mahim
