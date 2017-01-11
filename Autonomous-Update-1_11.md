@@ -39,7 +39,7 @@
 
 ## Subsystem ownership
 
-1. Drive( PID ) : R2D2
+1. Drive( PID ) : Arlenis/Mahim
 2. Intake : Leslie
 3. Mill : Sharom
 4. Shooter ( Camera + PID ) : Mahim
