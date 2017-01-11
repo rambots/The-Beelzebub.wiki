@@ -1,4 +1,4 @@
-1. Where are the 2 joysticks in the code?
+~~1. Where are the 2 joysticks in the code?~~
 2. Making it better 
  - Using PID to keep driving straight
  - Using the Gyro 
@@ -23,3 +23,4 @@
  - PIDs
  etc etc 
 18. Do we need to invert the motors?
+19. Remove joystick code from the subsystem and just keep it in commands
