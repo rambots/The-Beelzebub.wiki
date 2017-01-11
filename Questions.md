@@ -1,5 +1,6 @@
 ~~1. Where are the 2 joysticks in the code?~~
-2. Making it better 
+
+2. Making Drive SS better 
  - Using PID to keep driving straight
  - Using the Gyro 
  - Using NavX
