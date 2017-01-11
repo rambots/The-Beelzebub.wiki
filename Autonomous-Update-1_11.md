@@ -1,10 +1,12 @@
 ## Housekeeping
 
-1. Overview of what the design is gonna look like and how we will have subsystems ( mill, hood, drive, intake, shooter, peg ), actuators( pneumatics, servos ) and sensors ( encoders, camera ) on those
-2. Assignment of tasks 
-3. We have some wiggle room until the other teams catchup, so lets perfect the drive subsystem.
-4. Once the drive system current version is fixed per steps below, send pull request to merge into "Develop" [Mahim]
-5. Autonomous mode strategy 
+1. Overview of what the design is gonna look like and how we will have subsystems ( mill, hood, drive, intake, shooter, peg, climber ), actuators( pneumatics, servos ) and sensors ( encoders, camera ) on those. These are open to change.
+2. There will be new feature branches for each of these subsystems and you need to take ownership as per table below
+3. Autonomous mode strategy 
+4. We have some wiggle room until the other teams catchup, so lets perfect the drive subsystem.
+5. Status of v1.0.0
+6. Once the drive system current version is fixed per steps below, send pull request to merge into "Develop" [Mahim]
+7. Always look at Issues tab and Projects tab and move issues.
 
 ## Drive subsystem
 
@@ -22,19 +24,23 @@
     * Collision detection ( NavX )
   * Push important driving data to the Smart Dashboard
   * Add some logging to check drive system performance
+  * Monitor CPU usage ( once PID controllers are integrated )
 
 ## PID
 
 1. PID overview for Mahim, Arlenis
    * P, I, D, F
    * Using wheel encoders for the drive subsystem is the first task
+   * Not using PIDSubsystem. We will use our own PIDController objects
+   * Still deciding strategy of placement of PIDController thread.
 2. Using NavX ( Collision detection, AutoBalance and RotateToAngle ) [ http://www.kauailabs.com/public_files/navx-mxp/apidocs/java/com/kauailabs/navx/frc/AHRS.html ] ( Example code : https://github.com/frc4571/ExternalLibrarySampleCode )
 
 ## Subsystem ownership
 
-1. Drive : R2D2
+1. Drive( PID ) : R2D2
 2. Intake : Leslie
 3. Mill : Sharom
-4. Shooter : Mahim
-5. Peg : Arlenis
-6. Hood : Mahim
+4. Shooter ( Camera + PID ) : Mahim
+5. Peg ( PID ) : Arlenis
+6. Hood ( Math + PID )  : Mahim
+7. Climber : Sharom
