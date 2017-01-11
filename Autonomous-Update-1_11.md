@@ -7,6 +7,9 @@
 5. Status of v1.0.0
 6. Once the drive system current version is fixed per steps below, send pull request to merge into "Develop" [Mahim]
 7. Always look at Issues tab and Projects tab and move issues.
+8. Schedule :
+  - Now - 645 : Driver station + clean up v1.0.0
+  - 645-745 : PID
 
 ## Drive subsystem
 
@@ -31,6 +34,7 @@
 1. PID overview for Mahim, Arlenis
    * P, I, D, F
    * Difference between the theoretical PID and the programmatic PID
+   * Important classes and terminologies in WPI lib
    * Using wheel encoders for the drive subsystem is the first task ( to determine 'distance' traversed )
    * Using NavX is the next task ( to determine 'heading' )
    * Not using "extends PIDSubsystem" and neither do I want to "implements PIDOutput" We will use our own PIDController objects
