@@ -15,6 +15,7 @@
 12. Clean up the develop branch
 13. Add PID functionality to Crate Robot
 14. Should you have 1 PID controller for the entire drive subsystem or 1 PID controller per speed controller?
+
 ~~15. Do we have NavX/gyro?~~
 16. Come up with plan to introduce other subsystems to the team( shooter, gear dropper, intake, drive )
 17. Figure out how are we layering in the code for each subsystem?
