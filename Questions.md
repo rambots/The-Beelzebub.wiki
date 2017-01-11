@@ -7,7 +7,7 @@
 
 ~~3. Do we have 2 speed controllers or 4 speed controllers?~~
 
-~~4. How are we turning left or right using the tank drive? ~~
+~~4. How are we turning left or right using the tank drive?~~
 
 5. Can we turn in position?
 6. Using PIDController v/s writing your own?
