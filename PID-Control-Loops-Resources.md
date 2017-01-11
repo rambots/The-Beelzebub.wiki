@@ -1,3 +1,27 @@
+* http://robotics.stackexchange.com/questions/1711/approach-to-using-pid-to-get-a-differential-robot-driving-straight
+
+* http://robotics.stackexchange.com/questions/1232/how-can-i-use-the-arduino-pid-library-to-drive-a-robot-in-a-straight-line
+
+* http://arduino.net.ua/upload/information_system_8/1/3/1/item_131/information_items_property_171.pdf
+
+* https://www.reddit.com/r/FRC/comments/42gkod/pid_control_in_teleop/
+
+* https://www.chiefdelphi.com/forums/showthread.php?t=103964
+
+* https://www.chiefdelphi.com/forums/showthread.php?p=1446751#post1446751
+
+* https://www.chiefdelphi.com/forums/showthread.php?t=135360
+
+* https://www.chiefdelphi.com/forums/showthread.php?t=84964
+
+* https://www.chiefdelphi.com/forums/showthread.php?t=98358
+
+* http://wpilib.screenstepslive.com/s/4485/m/13809/l/599700-getting-your-robot-to-drive-with-the-robotdrive-class
+
+* https://github.com/Kauaibots/FRC/blob/master/Software/2016/DriveMule2016/src/org/usfirst/frc2465/Robot/subsystems/Drive.java
+
+* https://github.com/flamingchickens1540/frc-software-releases
+
 * http://wpilib.screenstepslive.com/s/3120/m/7912/l/79828-operating-the-robot-with-feedback-from-sensors-pid-control
 
 * http://nacsvn.aasd.k12.wi.us/repos/nac-software-publish/Utilities/Team93PIDController.java
