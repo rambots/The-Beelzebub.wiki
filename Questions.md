@@ -21,3 +21,4 @@
  - Sensor inputs
  - PIDs
  etc etc 
+18. Do we need to invert the motors?
