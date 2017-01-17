@@ -1,3 +1,18 @@
+# 1/17
+
+* https://github.com/Team3309/FRC2016/
+
+* https://www.chiefdelphi.com/media/papers/2663
+
+* https://github.com/CrossTheRoadElec/FRC-Examples
+
+* https://github.com/CrossTheRoadElec/FRC-Examples/blob/master/JAVA_VelocityClosedLoop/src/org/usfirst/frc/team469/robot/Robot.java
+
+* https://www.reddit.com/r/FRC/comments/41lvbe/using_talonsrx_for_flywheel_rpm_control/
+
+
+# 1/10
+
 * http://robotics.stackexchange.com/questions/1711/approach-to-using-pid-to-get-a-differential-robot-driving-straight
 
 * http://robotics.stackexchange.com/questions/1232/how-can-i-use-the-arduino-pid-library-to-drive-a-robot-in-a-straight-line
