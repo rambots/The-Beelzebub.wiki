@@ -1,4 +1,4 @@
-List of commands 
+# List of commands 
 
 | Subsystem     | Function   | Device | Button | Comments |
 | ------------- |:-------------:| ------------:|:------------:|:------------:|
