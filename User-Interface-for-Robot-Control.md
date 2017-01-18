@@ -30,4 +30,7 @@
 | Mill         |  Stop rollers |    |  | |
 | Shooter         |  On  |    |  | |
 | Shooter         |  Off |    |  | |
+| Hood         |  Short |    |  | |
+| Hood         |  Long |    |  | |
+| Hood         |  Vision mode |    |  | |
 
