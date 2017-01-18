@@ -1,5 +1,5 @@
 | Subsystem | Assignee   | Mentor  |
-| ------------- |:-------------:| ------------:|
+| :-------------: |:-------------:| :------------:|
 |    Drive     |  Mahim    |   Arjun           |
 |    Shooter     | Mahim     |     Arjun         |
 |    Intake    |  Sharom    |   Inyong           |
