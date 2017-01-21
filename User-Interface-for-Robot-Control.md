@@ -33,4 +33,6 @@
 | Hood         |  Short |    |  | |
 | Hood         |  Long |    |  | |
 | Hood         |  Vision mode |    |  | |
+| Light         |  On |    |  | |
+| Light         |  Off |    |  | |
 
