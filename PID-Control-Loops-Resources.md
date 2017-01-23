@@ -1,4 +1,30 @@
-# Best links 
+# Best drive train links 
+
+* https://www.chiefdelphi.com/forums/showthread.php?t=135360
+
+* https://github.com/yonip/team449-2016/blob/master/src/main/java/org/usfirst/frc/team449/robot/drive/tank/TankDriveSubsystem.java
+
+* https://www.chiefdelphi.com/forums/showthread.php?t=142037
+
+* https://www.chiefdelphi.com/forums/showthread.php?t=84964
+
+* https://www.chiefdelphi.com/forums/showthread.php?t=98358
+
+* https://github.com/Kauaibots/FRC/blob/master/Software/2016/DriveMule2016/src/org/usfirst/frc2465/Robot/subsystems/Drive.java
+
+* https://github.com/Team3309/FRC2016/blob/master/src/org/usfirst/frc/team3309/subsystems/Drive.java
+
+* https://github.com/CrossTheRoadElec/FRC-Examples/blob/master/JAVA_PositionClosedLoop/src/org/usfirst/frc/team469/robot/Robot.java
+
+* https://www.chiefdelphi.com/forums/showthread.php?t=154032
+
+# Best shooter links
+
+* https://www.chiefdelphi.com/media/papers/2663
+
+* https://www.reddit.com/r/FRC/comments/41lvbe/using_talonsrx_for_flywheel_rpm_control/
+
+* https://github.com/Team254/FRC-2013/blob/master/src/com/team254/lib/control/impl/FlywheelController.java
 
 
 # 1/23
