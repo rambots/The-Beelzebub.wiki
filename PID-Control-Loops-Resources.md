@@ -2,6 +2,8 @@
 
 * https://www.chiefdelphi.com/forums/showthread.php?t=154032
 
+* https://github.com/yonip/team449-2016/blob/master/src/main/java/org/usfirst/frc/team449/robot/drive/tank/components/PIDAngleController.java
+
 # 1/18
 
 * https://github.com/Team254/FRC-2013/blob/master/src/com/team254/lib/control/impl/FlywheelController.java
