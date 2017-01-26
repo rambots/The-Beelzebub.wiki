@@ -6,4 +6,4 @@
 
 * 1-3  - Brainstorm shooter
 
-* 3-5  - Drive System NavX ( mahim ), Basic shooter design ( arlenis, sharom), Mapping buttons to joystick on Smart Dashboard ( Leslie ), Merge into develop( Arjun ), Computer vision + GRIP ( Max ), Get webcam + retro-reflective tape inputs ( Inyong ), test and enhance intake code[ Bang bang/PID ] ( Sharom )
+* 3-5  - Drive System NavX ( mahim ), Basic shooter design ( arlenis, sharom), Mapping buttons to joystick on Smart Dashboard ( Leslie ), Merge into develop( Arjun ), Computer vision + GRIP ( Max ), Get webcam + retro-reflective tape inputs ( Inyong ), test and enhance intake code ( Sharom )
