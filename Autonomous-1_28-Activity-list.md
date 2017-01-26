@@ -1,4 +1,4 @@
-* 9-11 - Drive system Encoder PID testing, Commit all the gear, intake, mill, drive code 
+* 9-11 - Drive system Encoder PID testing, Commit all the gear, intake, mill, drive code, Read up on GRIP ( Arlenis ) 
 
 * 11-12- Test out gear, intake subsystems
 
