@@ -28,6 +28,7 @@
 
 * https://github.com/Team254/FRC-2013/blob/master/src/com/team254/lib/control/impl/FlywheelController.java
 
+* https://github.com/FRC1360/Stronghold2016/blob/master/src/main/java/org/usfirst/frc/team1360/robot/subsystems/ShooterSubsystem.java
 
 # 1/23
 
