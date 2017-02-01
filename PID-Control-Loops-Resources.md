@@ -30,6 +30,8 @@
 
 * https://github.com/FRC1360/Stronghold2016/blob/master/src/main/java/org/usfirst/frc/team1360/robot/subsystems/ShooterSubsystem.java
 
+* Best link so far :
+https://github.com/RickHansenRobotics/FRC-2016-1241-SH/blob/master/src/com/team1241/frc2016/subsystems/Shooter.java
 # 1/23
 
 * https://www.chiefdelphi.com/forums/showthread.php?t=154032
