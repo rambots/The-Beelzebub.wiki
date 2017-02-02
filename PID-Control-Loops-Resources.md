@@ -42,6 +42,8 @@ https://github.com/RickHansenRobotics/FRC-2016-1241-SH/blob/master/src/com/team1
 
 * https://github.com/Team254/FRC-2013/blob/master/src/com/team254/lib/control/impl/FlywheelController.java
 
+* http://www.embedded.com/design/prototyping-and-development/4211211/PID-without-a-PhD
+
 # 1/17
 
 * https://github.com/Team3309/FRC2016/
